@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" width="100%">
+        <tr>
+            <th>Emp No</th>
+            <th>Emp Name</th>
+            <th>Salary</th>
+            <th>Dept No</th>
+            <th>Dept Name</th>
+        </tr>
+        {%for emp in qs%}
+        <tr>
+            <td>{{emp.empno}}</td>
+            <td>{{emp.ename}}</td>
+            <td>{{emp.salary}}</td>
+            <td>{{emp.dept.deptno}}</td>
+            <td>{{emp.dept.dname}}</td>
+        </tr>
+        {%endfor%}
+    </table>
+</body>
+</html>

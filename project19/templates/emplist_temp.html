@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=table, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" width="100%">
+        <tr>
+            <th>Employee No</th>
+            <th>Employee Name</th>
+            <th>Employee Job</th>
+            <th>Employee Salary</th>
+        </tr>
+        {%for e in emp%}
+        <tr>
+            <td>{{e.empno}}</td>
+            <td>{{e.name}}</td>
+            <td>{{e.Job}}</td>
+            <td>{{e.salary}}</td>
+        </tr>
+        {%endfor%}
+
+    </table>
+    <a href="/empview">Add Employee</a>
+</body>
+</html>

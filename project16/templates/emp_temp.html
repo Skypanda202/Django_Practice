@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .err {
+            color: red;
+            font-size: 14;
+        }
+    </style>
+</head>
+
+<body>
+    <form method="post">
+        {%csrf_token%}
+        <div>
+            {{form.empno.label_tag}}
+            {{form.empno}}
+        </div>
+        <div>
+            {{form.empname.label_tag}}
+            {{form.empname}}
+            <div class="err">
+                {%if form.ename.errors%}
+                {{form.ename.errors}}
+                {%endif%}
+
+            </div>
+        </div>
+        <div>
+            {{form.job.label_tag}}
+            {{form.job}}
+            <div class="err">
+                {%if form.job.errors%}
+                {{form.job.errors}}
+                {%endif%}
+
+            </div>
+        </div>
+        <div>
+            {{form.salary.label_tag}}
+            {{form.salary}}
+        </div>
+        <div>
+            <input type="submit" value="submit" id="">
+        </div>
+    </form>
+    {%for error in form.non_field_errors%}
+    {{errors}}
+    {%endfor%}
+</body>
+
+</html>

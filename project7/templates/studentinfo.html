@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Data</title>
+</head>
+<body>
+    <table border="2" width ="100%">
+        <tr>
+            <td>Student roll number</td>
+            <td>{{rollno}}</td>
+        </tr>
+        <tr>
+            <td>Student name</td>
+            <td>{{name}}</td>
+        </tr>
+        <tr>
+            <td>Student Course</td>
+            <td>{{course}}</td>
+        </tr>
+        <tr>
+            <td>Student Photo</td>
+            <td><img src="{%static 'images/akash.jpg'%}" alt="img"></td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/empadd">
+        <table border="2" width="100%">
+            <tr>
+                <td>Employee No</td>
+                <td><input type="text" name="empno"></td>
+            </tr>
+            <tr>
+                <td>Employee Name</td>
+                <td><input type="text" name="ename"></td>
+            </tr>
+            <tr>
+                <td>Employee Job</td>
+                <td><input type="text" name="job"></td>
+
+            </tr>
+            <tr>
+                <td>Employee Salary</td>
+                <td><input type="text" name="salary"></td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="add" ></td>
+                <td><input type="reset" value="clear"></td>
+            </tr>
+        </table>
+    </form>
+    <h2>{{message}}</h2>
+</body>
+</html>
